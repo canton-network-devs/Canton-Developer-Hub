@@ -1291,7 +1291,7 @@
     "maker": "CCTools",
     "type": "partner",
     "category": "Data & Indexing",
-    "desc": "Daily record of Canton Network state as open CSV and JSON files (CC BY 4.0, no key), one row per UTC day derived from Canton Scan: issuance by reward type, supply, featured app rights, validator licenses and super validators. Gaps and revisions are published, and the open-source pipeline re-derives a published day from Scan.",
+    "desc": "Keyless daily Canton Network record from Scan as CSV and JSON (CC BY 4.0): CC issuance by reward type, reward coupon totals, the Super Validators' voted CC reference price, counts of featured app rights, validator licenses and Super Validators, and CC supply since 2026-09-02. One row per UTC day with gaps and revisions published, and an open-source verifier re-derives every series except supply from Scan.",
     "links": [
       {
         "label": "Network overview",
@@ -1317,7 +1317,7 @@
     "daml_sdk_version": null,
     "maintained_by": "CCTools",
     "dev_fund": false,
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "CCTools MCP",
@@ -1335,6 +1335,23 @@
     "maintained_by": "CCTools",
     "dev_fund": false,
     "last_updated": "2026-11-24"
+  },
+  {
+    "name": "CCTools Synchro",
+    "maker": "CCTools",
+    "type": "partner",
+    "category": "AI Tools",
+    "desc": "AI assistant that answers Canton Network questions from CCTools data (the daily record, governance, CIPs, the project directory) and, for build questions, points to the official Canton docs and to tools from CCTools' Build on Canton list and this catalog, citing the source of every answer. Asking needs a free CCTools account; it does not search the web or give financial advice.",
+    "links": [
+      {
+        "label": "Synchro",
+        "url": "https://cctools.network/synchro"
+      }
+    ],
+    "daml_sdk_version": null,
+    "maintained_by": "CCTools",
+    "dev_fund": false,
+    "last_updated": "2026-12-03"
   },
   {
     "name": "CCTools Ecosystem Directory",
@@ -1366,7 +1383,7 @@
     "maker": "CCTools",
     "type": "partner",
     "category": "APIs",
-    "desc": "Read-only REST API for Canton Network ecosystem data: the project directory, validators, featured apps, network stats, markets and DEX pools, governance votes and news, with an OpenAPI spec. Keys come with a plan (an evaluation key on request, CCTools Pro, paid Data plans, or free for 12 months to verified validator operators), and one market route can be paid per call with x402.",
+    "desc": "Read-only REST API for Canton Network data: CC price, CC burned, DeFi TVL, token supply, DEX pools, trades, app rewards, governance votes, news, validators, featured apps and the project directory, with an OpenAPI spec. Keys come with a plan (an evaluation key on request, CCTools Pro, paid Data plans, or free for 12 months to verified validator operators), and one market route can be paid per call with x402.",
     "links": [
       {
         "label": "Docs",
@@ -1384,7 +1401,7 @@
     "daml_sdk_version": null,
     "maintained_by": "CCTools",
     "dev_fund": true,
-    "last_updated": "2026-11-27"
+    "last_updated": "2026-12-01"
 },
   {
     "name": "Canton x402 Facilitator",
