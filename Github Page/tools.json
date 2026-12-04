@@ -1452,7 +1452,7 @@
         "url": "https://moonsonglabs.com/blog/bringing-git-based-dar-dependencies-to-canton-s-package-manager"
       }
      ],
-    "daml_sdk_version": 3.7.0,
+    "daml_sdk_version": null,
     "maintained_by": "Moonsong Labs",
     "dev_fund": true,
     "last_updated": "2026-12-04"
