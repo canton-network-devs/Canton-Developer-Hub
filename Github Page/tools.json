@@ -1445,13 +1445,13 @@
     "maker": "Moonsong Labs",
     "type": "partner",
     "category": "Smart Contract Dev",
-    "desc": "Git-based dependency support for dpm. Reference code from its source repository and pin dependencies to exact commits, making version control and upgrades easier to manage.",
+    "desc": "Git-based dependency support for dpm. Reference code from its source repository and pin dependencies to exact commits, making version control and upgrades easier to manage",
     "links": [
       {
         "label": "Guide",
-        "url": "https://moonsonglabs.com/blog/bringing-git-based-dar-dependencies-to-canton-s-package-manager/"
+        "url": "https://moonsonglabs.com/blog/bringing-git-based-dar-dependencies-to-canton-s-package-manager"
       }
-    ],
+     ],
     "daml_sdk_version": 3.7.0,
     "maintained_by": "Moonsong Labs",
     "dev_fund": true,
