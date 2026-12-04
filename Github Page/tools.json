@@ -1335,5 +1335,84 @@
     "maintained_by": "CCTools",
     "dev_fund": false,
     "last_updated": "2026-11-24"
+  },
+  {
+    "name": "Canton x402 Facilitator",
+    "maker": "ChainSafe",
+    "type": "partner",
+    "category": "APIs",
+    "desc": "Hosted x402 v2 facilitator on Canton DevNet and MainNet. It serves GET /v2/supported, POST /v2/verify and POST /v2/settle for scheme exact on canton:devnet and canton:mainnet, and settles Canton Coin through a transfer factory from a transaction the payer already signed.",
+    "links": [
+      {
+        "label": "Site",
+        "url": "https://x402.chainsafe.io/"
+      },
+      {
+        "label": "MainNet",
+        "url": "https://api-x402.chainsafe.io/v2/supported"
+      },
+      {
+        "label": "DevNet",
+        "url": "https://dev-api-x402.chainsafe.io/v2/supported"
+      },
+      {
+        "label": "Docs",
+        "url": "https://chainsafe.github.io/canton-x402-sdk/reference/http-api.html"
+      }
+    ],
+    "daml_sdk_version": null,
+    "maintained_by": "ChainSafe",
+    "dev_fund": false,
+    "last_updated": "2026-11-23"
+  },
+  {
+    "name": "Canton x402 SDK",
+    "maker": "ChainSafe",
+    "type": "partner",
+    "category": "SDKs",
+    "desc": "TypeScript packages for x402 on Canton, at 1.0.0: @chainsafe/x402-express gates an Express route, @chainsafe/x402-server-sdk prepares and signs on the payer's participant, @chainsafe/x402-client calls verify and settle, and @chainsafe/x402-core holds the wire types and requirementsHash.",
+    "links": [
+      {
+        "label": "Repo",
+        "url": "https://github.com/ChainSafe/canton-x402-sdk"
+      },
+      {
+        "label": "Docs",
+        "url": "https://chainsafe.github.io/canton-x402-sdk/"
+      },
+      {
+        "label": "npm",
+        "url": "https://www.npmjs.com/package/@chainsafe/x402-core"
+      }
+    ],
+    "daml_sdk_version": null,
+    "maintained_by": "ChainSafe",
+    "dev_fund": false,
+    "last_updated": "2026-11-23"
+  },
+  {
+    "name": "Canton x402 Merchant Dashboard",
+    "maker": "ChainSafe",
+    "type": "partner",
+    "category": "APIs",
+    "desc": "Hosted console for merchants taking x402 payments on Canton DevNet and MainNet. A merchant links a Canton party, creates an API key, and reads settlements, with a separate account and key on each network.",
+    "links": [
+      {
+        "label": "MainNet",
+        "url": "https://dashboard-x402.chainsafe.io/"
+      },
+      {
+        "label": "DevNet",
+        "url": "https://dev-dashboard-x402.chainsafe.io/"
+      },
+      {
+        "label": "Docs",
+        "url": "https://chainsafe.github.io/canton-x402-sdk/get-started/accept-payments.html"
+      }
+    ],
+    "daml_sdk_version": null,
+    "maintained_by": "ChainSafe",
+    "dev_fund": false,
+    "last_updated": "2026-10-23"
   }
 ]
