@@ -58,6 +58,8 @@ button { cursor: pointer; font-family: inherit; }
 .header-btn.outline:hover { border-color: rgba(255,255,252,0.45); color: var(--white); }
 .header-btn.filled { border: 1px solid var(--yellow); background: var(--yellow); color: var(--black); font-weight: 500; }
 .header-btn.filled:hover { background: #e8f080; }
+.header-btn.halffilled { border: 1px solid var(--lilac); background: var(--lilac); color: var(--black); font-weight: 500; }
+.header-btn.halffilled:hover { background: #D5A5E3; }
 .header-btn.ghost { border: 1px solid rgba(255,255,252,0.1); color: rgba(255,255,252,0.5); background: transparent; font-size: 11px; }
 .header-btn.ghost:hover { border-color: rgba(255,255,252,0.25); color: rgba(255,255,252,0.75); }
 @media (max-width: 600px) { .header-btn.outline { display: none; } }
@@ -459,8 +461,6 @@ body { background: transparent; color: var(--text); }
 .header-btn.outline { border-color: var(--line-2); color: var(--body); }
 .header-btn.outline:hover { border-color: var(--line-3); color: var(--white); }
 .header-btn.filled:hover { background: var(--white); border-color: var(--white); }
-
-/* Sidebar feeds (the restyled side panel) */
 .sidebar { border-right: 1px solid var(--line); background: rgba(7,6,11,.55); }
 .sidebar-label { font-family: var(--mono); color: var(--lilac); }
 .sidebar-label::after { background: var(--line); }
@@ -608,6 +608,7 @@ body { background: transparent; color: var(--text); }
   <div class="logo">Build on Canton</div>
   <div class="header-actions">
     <a class="header-btn outline" href="https://github.com/canton-network-devs/Canton-Developer-Hub/issues/new?assignees=&labels=bad+tool+report&template=&title=%5BBad+Tool+Report%5D+Tool+Name+Here&body=%23%23+Tool+Report%0A%0A**Tool+name:**%20%0A**Issue:**%20%0A**Link+to+tool:**%20%0A**Additional+context:**%20" target="_blank" rel="noopener">Report a tool</a>
+    <a class="header-btn halffilled" href="https://docs.canton.network" target="_blank" rel="noopener">Docs</a>
     <a class="header-btn filled" href="https://github.com/canton-network-devs/Canton-Developer-Hub/blob/main/Contributing.md" target="_blank" rel="noopener">Submit your tool</a>
   </div>
 </header>
