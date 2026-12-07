@@ -1498,5 +1498,72 @@
     "maintained_by": "ChainSafe",
     "dev_fund": false,
     "last_updated": "2026-10-23"
+  },
+  {
+    "name": "Canton Venues API",
+    "maker": "Canton Venues",
+    "type": "partner",
+    "category": "APIs",
+    "desc": "Read-only JSON API with live market data for nine Canton trading venues (Temple, Cantex, Rocky, Kora, Tradecraft, OneSwap, Pool Party, Ekiden, Canborsa), refreshed every five minutes with no key or sign-up: token prices, depth, 24h volume, pools, perps and each token's premium to its outside reference price. /quote prices a swap of any size on every venue with pool, book and network fees included, and /check re-prices a past fill against the best venue at that time.",
+    "links": [
+      {
+        "label": "Docs",
+        "url": "https://cantonvenues.com/build/"
+      },
+      {
+        "label": "Endpoints",
+        "url": "https://cantonvenues.com/api/v1/"
+      },
+      {
+        "label": "llms.txt",
+        "url": "https://cantonvenues.com/llms.txt"
+      }
+    ],
+    "daml_sdk_version": null,
+    "maintained_by": "Canton Venues",
+    "dev_fund": false,
+    "last_updated": "2026-12-04"
+  },
+  {
+    "name": "Canton Venues MCP",
+    "maker": "Canton Venues",
+    "type": "partner",
+    "category": "AI Tools",
+    "desc": "Read-only MCP server over streamable HTTP at https://cantonvenues.com/mcp that gives AI agents live market data for Canton trading venues, with no key or account. Twelve tools: market_overview, list_tokens, token, quote, premiums, spreads, alerts, pools, venues, perps, exit_cost and check_trade.",
+    "links": [
+      {
+        "label": "Setup & tools",
+        "url": "https://cantonvenues.com/build/"
+      },
+      {
+        "label": "Repo",
+        "url": "https://github.com/olevasyliev/canton-venues-sdk"
+      }
+    ],
+    "daml_sdk_version": null,
+    "maintained_by": "Canton Venues",
+    "dev_fund": false,
+    "last_updated": "2026-12-04"
+  },
+  {
+    "name": "Canton Venues SDK",
+    "maker": "Canton Venues",
+    "type": "partner",
+    "category": "SDKs",
+    "desc": "Open-source Python SDK (Apache-2.0, Python 3.11+) with typed adapters for nine Canton trading venues: Temple, Cantex, Rocky, Kora, Tradecraft, OneSwap, Pool Party, Ekiden and Canborsa. It reads pools, order books, tickers and funding rates into one domain model, can swap on Cantex, and includes the collector, API and MCP server behind cantonvenues.com as a worked example; it installs from GitHub with pip.",
+    "links": [
+      {
+        "label": "Repo",
+        "url": "https://github.com/olevasyliev/canton-venues-sdk"
+      },
+      {
+        "label": "Sources",
+        "url": "https://github.com/olevasyliev/canton-venues-sdk/blob/main/SOURCES.md"
+      }
+    ],
+    "daml_sdk_version": null,
+    "maintained_by": "Canton Venues",
+    "dev_fund": false,
+    "last_updated": "2026-12-04"
   }
 ]
