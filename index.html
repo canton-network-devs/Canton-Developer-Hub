@@ -1333,7 +1333,7 @@ async function loadTools() {
 function init() { loadFeeds(); loadTools().then(watchDirectory); }
 document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", init) : init();
 </script>
-<script src="starfield.js" defer></script>
+<script src="api/starfield.js" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
