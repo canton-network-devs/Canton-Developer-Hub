@@ -1498,5 +1498,26 @@
     "maintained_by": "ChainSafe",
     "dev_fund": false,
     "last_updated": "2026-10-23"
+  },
+  {
+    "name": "Procur3",
+    "maker": "Procur3",
+    "type": "partner",
+    "category": "Smart Contract Dev",
+    "desc": "Security procurement marketplace where a Canton team posts one scope for a Daml smart contract audit, penetration test or formal verification, receives quotes from vetted security firms that audit Daml, and compares them before awarding the work. The firms carry out the security work and Procur3 runs the procurement process; posting a request is free for teams.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://procur3.io"
+      },
+      {
+        "label": "Security firms",
+        "url": "https://procur3.io/auditors"
+      }
+    ],
+    "daml_sdk_version": null,
+    "maintained_by": "Procur3",
+    "dev_fund": false,
+    "last_updated": "2026-12-15"
   }
 ]
