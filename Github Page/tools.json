@@ -1498,5 +1498,26 @@
     "maintained_by": "ChainSafe",
     "dev_fund": false,
     "last_updated": "2026-10-23"
+  },
+  {
+    "name": "Damlnaut",
+    "maker": "Anuoluwapo Adeleke (QuillAudits)",
+    "type": "partner",
+    "category": "Smart Contract Dev",
+    "desc": "Capture-the-flag game for learning Daml security. Players read deliberately vulnerable contracts and exploit them on a live Canton ledger, signing each move through a wallet as a guest with no setup, and a verifier contract mints a flag for each correct exploit.",
+    "links": [
+      {
+        "label": "Play",
+        "url": "https://damlnaut.up.railway.app"
+      },
+      {
+        "label": "Repo",
+        "url": "https://github.com/cryptanu/damlnaut"
+      }
+    ],
+    "daml_sdk_version": "3.4.10",
+    "maintained_by": "Anuoluwapo Adeleke (QuillAudits)",
+    "dev_fund": false,
+    "last_updated": "2026-12-24"
   }
 ]
